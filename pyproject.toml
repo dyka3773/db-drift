@@ -29,11 +29,11 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "oracledb==26.1.0",
+    "oracledb==26.2.0",
     "psycopg[binary]==3.3.9",
     "pymysql==1.2.4",
     "python-dotenv==1.2.4",
-    "pyyaml==6.0.3",
+    "pyyaml==6.0.4",
     "sqlmodel==0.0.49",
     "sshtunnel==0.5.1",
 ]
