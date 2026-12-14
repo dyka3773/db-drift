@@ -30,7 +30,7 @@ classifiers = [
 ]
 dependencies = [
     "oracledb==26.2.0",
-    "psycopg[binary]==3.3.9",
+    "psycopg[binary]==3.3.10",
     "pymysql==1.2.4",
     "python-dotenv==1.2.4",
     "pyyaml==6.0.4",
